@@ -1,0 +1,163 @@
+/* start glopal style */
+.container{
+    width: 80%;
+    margin: auto;
+}
+   body{
+    margin: 0;
+   }
+/* end glopal style */
+
+/* start navbar style */
+.header .navbar{
+   position: fixed;
+   top: 0%;
+   left: 0%;
+   width: 100%;
+   padding:10px 0;
+   background-color: #ABA8A8;
+   
+}
+.header .navbar .logo{
+   
+        width: 15%;
+    display: inline-block;
+}
+.header .navbar .nav-menu{
+   
+    width: 80%;
+    display: inline-block;
+}
+.header .navbar .logo img{
+    width: 100%;
+    vertical-align: middle;
+}
+.header .navbar .nav-menu ul{
+    text-align: end;
+    list-style-type: none;
+}
+.header .navbar .nav-menu ul li{
+   display: inline-block;
+   padding-inline: 10px;
+}
+.header .navbar .nav-menu ul li a{
+text-decoration: none;
+color: white;
+}
+/* end navbar style */
+
+/* start header style */
+.header{
+    background-image: url(../images/photo_2024-09-26_20-48-52.jpg);
+    height:100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.header .header-content{
+      text-align: center;
+      padding-top:200px ;
+      color: white;
+}
+h1{
+    font-size: 80px;
+}
+.header .header-content span{
+    font-size: 20px;
+}
+.header .header-content button{
+    padding: 10px;
+}
+/* end header style */
+
+/* start who-we-are style */
+    .who-we-are{
+        
+        padding: 70px 0px;
+    }
+    .who-we-are .who-we-are-image{
+       
+        width: 45%;
+        display: inline-block;
+        vertical-align: top;
+    }
+    .who-we-are .who-we-are-image img{
+        width:100%;
+        display: block;
+    }
+    .who-we-are .who-we-are-content{
+        
+        width: 45%;
+        display: inline-block;
+        padding-left: 50px;
+    }
+    .who-we-are .who-we-are-content ul{
+        list-style-type: none;
+    }
+    .who-we-are .who-we-are-content ul li{
+        padding-block: 10px;
+    }
+    .who-we-are .who-we-are-content ul li img{
+            width:50px;
+            vertical-align: middle;
+    }
+/* start who-we-are style */
+
+/* start our location style */
+     .our-location{
+        background-color:gainsboro;
+        padding: 70px 0px;
+     }
+     .our-location .our-location-content{
+       
+        width: 45%;
+        display: inline-block;
+        padding-right: 50px ;
+        padding-block: 50px;
+     }
+     .our-location .our-location-content h2{
+           font-size: 30px;
+     }
+     
+     .our-location .our-location-image{
+       
+        width: 45%;
+        display: inline-block;
+        vertical-align: top;
+     }
+     .our-location .our-location-image img{
+        width: 100%;
+        display: block;
+     }
+/* end our location style */
+/* start contact section */
+.contact-information{
+    
+    padding: 70px 0;
+}
+.contact-information .contact-caption{
+  
+    width: 45%;
+    float: left;
+    padding-block: 30px;
+}
+.contact-information .contact-caption ul{
+    list-style-type: none;
+}
+.contact-information .contact-caption ul li{
+    padding-block: 10px;
+}
+.contact-information .contact-caption ul li img{
+    width: 50px;
+    vertical-align: middle;
+}
+.contact-information .contact-map{
+  
+    width: 45%;
+    float: left;
+}
+.contact-information .contact-map iframe{
+    width: 100%;
+    display: block;
+}
+/* end contact section */
